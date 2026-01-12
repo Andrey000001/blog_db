@@ -1,0 +1,49 @@
+# 1. СИСТЕМНЫЕ ФАЙЛЫ
+.DS_Store           # MacOS системный файл
+Thumbs.db           # Windows превью
+desktop.ini         # Windows настройки папок
+
+# 2. СРЕДА РАЗРАБОТКИ (IDE/редакторы)
+.vscode/            # Настройки VS Code (кроме рабочих!)
+.idea/              # JetBrains IDE
+*.swp               # Vim swap файлы
+*.swo
+
+# 3. ЛОГИ И ВРЕМЕННЫЕ ФАЙЛЫ
+*.log              # Логи приложения
+npm-debug.log*     # Логи npm
+yarn-debug.log*
+yarn-error.log*
+*.pid              # PID файлы
+*.seed
+*.pid.lock
+
+# 4. КЭШ И ПАПКИ ЗАВИСИМОСТЕЙ
+node_modules/      
+.cache/
+.temp/
+tmp/
+temp/
+
+
+# ДИСТРИБУТИВ И СБОРКА
+dist/              # Скомпилированный JavaScript
+build/             
+out/
+coverage/          # Отчёты тестов
+
+# НАСТРОЙКИ ПАКЕТНЫХ МЕНЕДЖЕРОВ
+package-lock.json  
+yarn.lock
+pnpm-lock.yaml
+npm-debug.log*
+
+# КОНФИГУРАЦИОННЫЕ ФАЙЛЫ (кроме примеров)
+.env              
+.env.local
+.env.development
+.env.production
+
+# ТЕСТЫ И МЕТРИКИ
+.nyc_output
+.nycrc
